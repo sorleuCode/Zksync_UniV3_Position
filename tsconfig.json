@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "strict": false,
+    "resolveJsonModule": true,
+    "outDir": "dist",
+    "skipLibCheck": true
+  },
+  "include": ["hardhat.config.ts", "deploy/**/*.ts"],
+  "exclude": ["node_modules"]
+}

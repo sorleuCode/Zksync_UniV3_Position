@@ -1,0 +1,29 @@
+{
+  "name": "zksync-position-manager",
+  "version": "1.0.0",
+  "description": "UUPS-upgradeable Uniswap V3 Position Manager on zkSync Era",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat deploy-zksync --network zkSyncSepolia",
+    "verify": "hardhat verify --network zkSyncSepolia"
+  },
+  "devDependencies": {
+    "@matterlabs/hardhat-zksync-deploy": "^1.5.0",
+    "@matterlabs/hardhat-zksync-solc": "^1.2.5",
+    "@matterlabs/hardhat-zksync-upgradable": "^1.7.0",
+    "@matterlabs/hardhat-zksync-verify": "^1.9.1",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.2.0",
+    "@openzeppelin/contracts-upgradeable": "^5.2.0",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.4",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0"
+  }
+}
